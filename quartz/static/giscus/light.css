@@ -97,3 +97,18 @@ main .pagination-loader-container {
 main .gsc-loading-image {
   background-image: url("https://github.githubassets.com/images/mona-loading-default.gif");
 }
+
+@font-face {
+  font-family: "IRANSansXVF";
+  src: url("https://karimahsani.ir/static/fonts/IRANSansXVF.woff2")
+    format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+main {
+  font-family: "IRANSansXVF", sans-serif;
+  direction: rtl;
+  text-align: right;
+}
