@@ -60,7 +60,7 @@ main {
   --color-segmented-control-bg: #eaeef2;
   --color-segmented-control-button-bg: #fff;
   --color-segmented-control-button-selected-border: #8c959f;
-  --color-fg-default: black; /* --dark */ /* #2b2b2b */
+  --color-fg-default: #2b2b2b; /* --dark */
   --color-fg-muted: #4e4e4e; /* --darkgray */
   --color-fg-subtle: #4e4e4e; /* --darkgray */
   --color-canvas-default: #fff;
@@ -98,7 +98,7 @@ main .gsc-loading-image {
   background-image: url("https://github.githubassets.com/images/mona-loading-default.gif");
 }
 
-@font-face {
+/* @font-face {
   font-family: "IRANSansXVF";
   src: url("https://karimahsani.ir/static/fonts/IRANSansXVF.woff2")
     format("woff2");
@@ -111,4 +111,4 @@ main {
   font-family: "IRANSansXVF", sans-serif;
   direction: rtl;
   text-align: right;
-}
+} */
