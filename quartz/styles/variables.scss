@@ -13,7 +13,7 @@
  */
 $breakpoints: (
   mobile: 800px,
-  desktop: 1200px,
+  desktop: 1100px,
 );
 
 $mobile: "(width <= #{map.get($breakpoints, mobile)})";
