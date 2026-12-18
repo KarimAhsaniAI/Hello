@@ -92,6 +92,7 @@ plugins:
     order: 50
     layout:
       position: left
+      display: desktop-only
       priority: 30
   - source: "@quartz-community/description"
     enabled: true
