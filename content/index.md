@@ -2,6 +2,7 @@
 title: خوش آمدید!
 ---
 
+<div>
 <main class="home-page" dir="rtl">
 
   <section class="home-hero">
@@ -154,3 +155,4 @@ title: خوش آمدید!
   </footer>
 
 </main>
+</div>
