@@ -275,3 +275,320 @@ footer p a {
   unicode-bidi: isolate;
   display: inline-block;
 }
+
+
+
+/* =================================
+   صفحه اصلی
+================================= */
+
+.home-page {
+  direction: rtl;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  color: var(--dark);
+}
+
+/* =================================
+   معرفی و تصویر
+================================= */
+
+.home-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+  padding: 1.5rem 0 3rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.portrait-frame {
+  width: 190px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 5px solid var(--lightgray);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
+
+.portrait-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 650px;
+}
+
+.hero-content h1 {
+  margin: 0 0 1rem;
+  font-size: 1.8rem;
+  line-height: 1.7;
+}
+
+.hero-description {
+  margin-bottom: 1.5rem;
+  color: var(--darkgray);
+  line-height: 2.1;
+}
+
+/* =================================
+   دکمه‌ها
+================================= */
+
+.hero-link,
+.featured-link,
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--secondary);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--secondary) 9%, var(--light));
+  color: var(--dark);
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.hero-link:hover,
+.featured-link:hover,
+.social-links a:hover {
+  background: color-mix(in srgb, var(--secondary) 17%, var(--light));
+  color: var(--dark);
+  transform: translateY(-2px);
+}
+
+/* =================================
+   علایق
+================================= */
+
+.home-interests,
+.home-featured,
+.home-contact {
+  padding: 2.5rem 0;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+.section-heading {
+  margin-bottom: 1.3rem;
+}
+
+.section-heading h2,
+.contact-heading h2 {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.8;
+}
+
+.interest-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.interest-item {
+  display: grid;
+  grid-template-columns: 42px 130px 1fr;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--lightgray) 22%, var(--light));
+}
+
+.interest-number {
+  color: var(--secondary);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.interest-item h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.interest-item p {
+  margin: 0;
+  color: var(--darkgray);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* =================================
+   نوشته آغازین
+================================= */
+
+.featured-card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 1.3rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--lightgray) 22%, var(--light));
+}
+
+.featured-number {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--secondary) 12%, var(--light));
+  color: var(--secondary);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.featured-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.featured-content h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.featured-content p {
+  margin: 0;
+  color: var(--darkgray);
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.featured-link {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+/* =================================
+   ارتباط
+================================= */
+
+.contact-heading {
+  margin-bottom: 1.2rem;
+}
+
+.contact-heading p {
+  margin: 0.6rem 0 0;
+  color: var(--darkgray);
+  line-height: 1.9;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.social-links a {
+  min-width: 110px;
+}
+
+/* =================================
+   پابرگ
+================================= */
+
+.home-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  padding-top: 1.5rem;
+  color: var(--darkgray);
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+
+/* =================================
+   نمایشگر متوسط
+================================= */
+
+@media (max-width: 700px) {
+
+  .featured-card {
+    flex-wrap: wrap;
+  }
+
+  .featured-content {
+    flex-basis: calc(100% - 65px);
+  }
+
+  .featured-link {
+    margin-right: 60px;
+  }
+
+}
+
+/* =================================
+   موبایل
+================================= */
+
+@media (max-width: 480px) {
+
+  .home-page {
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
+  }
+
+  .portrait-frame {
+    width: 160px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.45rem;
+  }
+
+  .interest-item {
+    grid-template-columns: 35px 1fr;
+    gap: 0.3rem 0.7rem;
+  }
+
+  .interest-number {
+    grid-row: span 2;
+  }
+
+  .interest-item p {
+    grid-column: 2;
+  }
+
+  .featured-card {
+    gap: 0.8rem;
+  }
+
+  .featured-content {
+    flex-basis: calc(100% - 60px);
+  }
+
+  .featured-link {
+    margin-right: 0;
+  }
+
+  .social-links a {
+    flex: 1 1 100%;
+  }
+
+  .home-footer {
+    flex-direction: column;
+  }
+
+}
+
