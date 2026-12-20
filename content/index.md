@@ -130,7 +130,7 @@ target="_blank" rel="noopener noreferrer">
 </section>
 
 <footer class="home-footer">
-<p>کریم احسنی</p>
+<span>کریم احسنی</span>
 <span>ساخته‌شده با علاقه به یادگیری و اندیشه</span>
 </footer>
 
