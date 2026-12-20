@@ -23,11 +23,7 @@ h6 {
   font-family: "IRANSansXVF", sans-serif;
 }
 
-// .page article h2 {
-//   border-right: 3px solid var(--secondary);
-//   margin-top: 2.5rem;
-//   margin-bottom: 1.1rem;
-// }
+
 .page article h2 {
   font-size: 1rem;
   font-weight: 750;
@@ -48,11 +44,13 @@ h6 {
 
 .page article p {
   font-size: 1rem;
-  font-weight: 400;
+  font-weight: 200;
   line-height: 2rem;
   margin-block: 0 1rem;
+  // margin-block: 0 0.6rem;
+  text-indent: 1rem;
+  text-align: justify;
 }
-
 
 .page article .heading-description {
   color: rgb(136, 136, 136);
@@ -62,6 +60,26 @@ h6 {
   margin-bottom: 1rem;
   padding-right: 1rem;
   margin-top: -1.25rem;
+}
+
+// To convert English number to Farsi
+// .page article ol {
+//   font-feature-settings: "ss02";
+//   // font-feature-settings: "ss02" 1;
+// }
+.page article ol {
+  list-style: none;
+  counter-reset: item;
+}
+.page article ol li {
+  counter-increment: item;
+}
+.page article ol li::before {
+  content: counter(item) ". ";
+  // font-family: "IRANSansXVF";
+  font-weight: 200;
+  // color: var(--secondary);
+  font-feature-settings: "ss02";
 }
 
 // To increase priority we use the following code:
