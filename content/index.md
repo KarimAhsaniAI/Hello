@@ -89,7 +89,25 @@ alt="کریم احسنی"
 </p>
 </div>
 
-<a class="featured-link" href="/Learning-in-the-Age-of-AI">
+<a class="featured-link" href="/learning-in-the-age-of-ai">
+خواندن نوشته
+<span aria-hidden="true">←</span>
+</a>
+
+</article>
+
+<article class="featured-card">
+
+<div class="featured-number">۰۲</div>
+
+<div class="featured-content">
+<h3>یادداشت‌برداری؛ زیرساخت استفاده مؤثر از هوش مصنوعی</h3>
+<p>
+در عصر هوش مصنوعی، کیفیت کمکی که از ابزارهای هوشمند می‌گیریم تا حد زیادی به اطلاعات و دانشی بستگی دارد که درباره خودمان، تجربیاتمان، ایده‌ها و شیوه انجام کارهایمان در اختیار آن‌ها قرار می‌دهیم.
+</p>
+</div>
+
+<a class="featured-link" href="/ai-and-notes">
 خواندن نوشته
 <span aria-hidden="true">←</span>
 </a>
