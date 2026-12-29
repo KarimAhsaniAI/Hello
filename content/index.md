@@ -2,7 +2,7 @@
 title: خوش آمدید!
 banner:
 cover:
-image: /static/images/knowledge-building.jpg
+image: /static/images/ocean-moment.jpg
 thumbnail:
 ---
 ## سلام، خوش آمدی.
