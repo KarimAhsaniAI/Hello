@@ -222,7 +222,7 @@ plugins:
     options:
       rootName: خانه
   - source: "@quartz-community/comments"
-    enabled: true
+    enabled: flase
     options:
       provider: giscus
       options: # options: {}
