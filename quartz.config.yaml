@@ -248,7 +248,7 @@ plugins:
       links:
         # GitHub: https://github.com/jackyzha0/quartz
         # Discord Community: https://discord.gg/cRFFHYye7t
-      # message: "© 2026 Karim Ahsani. All rights reserved."
+      message: "© 2026 Karim Ahsani. All rights reserved."
     layout:
       position: footer
       priority: 50
