@@ -2,8 +2,8 @@
 title: خوش آمدید!
 description: گوشه‌ای از دنیای من؛ پر از لحظه‌ها، تصویرها و حس‌هایی که دوست دارم با تو قسمت کنم.
 banner:
-cover: /static/images/ocean-moment.jpg
-image: /static/images/ocean-moment.jpg
+cover: images/ocean-moment.jpg
+image: images/ocean-moment.jpg
 thumbnail:
 ---
 ## سلام، خوش آمدی.
