@@ -1,7 +1,8 @@
 ---
 title: خوش آمدید!
+description: گوشه‌ای از دنیای من؛ پر از لحظه‌ها، تصویرها و حس‌هایی که دوست دارم با تو قسمت کنم.
 banner:
-cover:
+cover: /static/images/ocean-moment.jpg
 image: /static/images/ocean-moment.jpg
 thumbnail:
 ---
