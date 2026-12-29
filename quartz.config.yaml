@@ -221,27 +221,27 @@ plugins:
       condition: not-index
     options:
       rootName: خانه
-  - source: "@quartz-community/comments"
-    enabled: flase
-    options:
-      provider: giscus
-      options: # options: {}
-        repo: KarimAhsaniAI/Hello
-        repoId: "R_kgDOWXRekQ"
-        category: Announcements
-        categoryId: "DIC_kwDOWXRekc4DNvYo"
-        mapping: url
-        strict: 1
-        reactionsEnabled: 1
-        emitMetadata: "0"
-        inputPosition: top
-        lang: fa
-        themeUrl: "https://karimahsani.ir/static/giscus"
-        lightTheme: light
-        darkTheme: dark
-    layout:
-      position: afterBody
-      priority: 10
+  # - source: "@quartz-community/comments"
+  #   enabled: true
+  #   options:
+  #     provider: giscus
+  #     options: # options: {}
+  #       repo: KarimAhsaniAI/Hello
+  #       repoId: "R_kgDOWXRekQ"
+  #       category: Announcements
+  #       categoryId: "DIC_kwDOWXRekc4DNvYo"
+  #       mapping: url
+  #       strict: 1
+  #       reactionsEnabled: 1
+  #       emitMetadata: "0"
+  #       inputPosition: top
+  #       lang: fa
+  #       themeUrl: "https://karimahsani.ir/static/giscus"
+  #       lightTheme: light
+  #       darkTheme: dark
+  #   layout:
+  #     position: afterBody
+  #     priority: 10
   - source: "@quartz-community/footer"
     enabled: true
     options:
