@@ -23,6 +23,10 @@ h6 {
   font-family: "IRANSansXVF", sans-serif;
 }
 
+// مخفی کردن یه تگ br در صفحه اصلی
+body[data-slug="index"] hr {
+  display: none;
+}
 
 .page article {
   padding: 2rem;
