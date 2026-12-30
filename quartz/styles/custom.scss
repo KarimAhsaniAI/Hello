@@ -778,14 +778,14 @@ footer p a {
 @media (max-width: 800px) {
   /* عنوان سایت در سمت راست */
   .page-title {
-    order: 1;
+    order: 2;
     margin-left: 0;
     margin-right: auto;
   }
   
   /* آیکن‌ها در سمت چپ */
   .flex-component {
-    order: 2;
+    order: 1;
     margin-right: 0;
     margin-left: auto;
   }
