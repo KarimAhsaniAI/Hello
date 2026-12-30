@@ -749,3 +749,26 @@ footer p a {
     border-radius: 14px;
   }
 }
+
+
+// تنظیم باکس جستجو در نمای موبایل
+
+@media (max-width: 800px) {
+  .search .search-button {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    justify-content: center;
+    border: none;
+    background: transparent;
+  }
+
+  .search .search-button p {
+    display: none;
+  }
+
+  .search .search-button svg {
+    display: block;
+    margin: 0;
+  }
+}
